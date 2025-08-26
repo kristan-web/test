@@ -1,4 +1,6 @@
-<?php include('includes/header.php')?>
+<?php
+$con = new mysqli('localhost', 'root','','school_database');
+?>
 
 <?php
 
@@ -36,6 +38,10 @@ if(isset($_POST["submit_student"])){
     
 }
 
+function showStudents($con){
+    $con->query("SELECT * FROM tbl_students;");
+}
+
 
 
 
@@ -45,5 +51,3 @@ if(isset($_POST["submit_student"])){
 
 
 ?>
-
-<?php include('includes/footer.php')?>

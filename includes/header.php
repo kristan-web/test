@@ -1,5 +1,6 @@
 <?php 
-$con = new mysqli('localhost', 'root','','school_database');
+include('code.php');
+
 ?>
 
 <!DOCTYPE html>
